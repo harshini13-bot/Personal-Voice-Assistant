@@ -1,0 +1,25 @@
+What is the time?
+
+Tell me today's date.
+
+Search Google Artificial Intelligence.
+
+Play Shape of You on YouTube.
+
+Tell me a joke.
+
+Search Wikipedia Python.
+
+Open Calculator.
+
+Open Notepad.
+
+Open Chrome.
+
+Shutdown Computer.
+
+Restart Computer.
+
+Cancel Shutdown.
+
+Exit.
